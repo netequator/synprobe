@@ -25,6 +25,11 @@
 - Loopback probe (`127.0.0.1`): open listener emitted `syn_connect_ok` (`0.503` ms, `0.172` ms); closed port emitted `syn_connect_rst` (`1007.707` ms, `errno: 10061`); `--mode raw` on Windows exited `2` with Winsock diagnostic.
 - WSL2 Ubuntu check: `python3 poc.py --test` passed; `--mode raw` exited `2` with `CAP_NET_RAW` diagnostic as expected without privileges.
 
+### Remote Bootstrap
+- Published repository to GitHub: `netequator/synprobe` (commit `6a69b2a`).
+- Configured topics: `tcp`, `network-security`, `packet-analysis`, `python3`, `rfc1071`, `latency`.
+- Filed tracking Issue #1: `extract synprobe package layout and add deterministic pytest suite` (https://github.com/netequator/synprobe/issues/1).
+
 ### Next Steps (Day 2)
 - Extract modular package (`synprobe/checksum.py`, `synprobe/wire.py`, `synprobe/stats.py`, `synprobe/cli.py`, `pyproject.toml`) while keeping `poc.py` as a backward-compatible shim.
 - Build deterministic `pytest` suite covering RFC 1071 odd-length vectors, malformed/fragmented headers, and correlation edge cases.
